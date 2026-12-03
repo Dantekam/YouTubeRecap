@@ -22,3 +22,14 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Application build files
+build/
+dist/
+*.spec
+
+# Temporary import files
+watch-history.import
+
+# Google Takeout archives
+takeout-*.zip
